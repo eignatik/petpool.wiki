@@ -14,3 +14,5 @@ Please kindly read it and apply in your collaboration activities.
 
 `feature/<feature_name>#<issue_number>`
 
+`hotfix/<fix_name>#<issue_number>`
+
