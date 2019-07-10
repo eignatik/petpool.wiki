@@ -6,11 +6,11 @@ Please kindly read it and apply in your collaboration activities.
 1. We use pull requests. Two approvals are required to proceed with merging. The pull request owner should merge his pull requests once build checks are completed and two approvals collected.
 1. Naming of branches is to be as the following:
 
-master
+`master`
 
-develop
+`develop`
 
-release-<version>
+`release-<version>`
 
-feature/<feature_name>#<issue_number>
+`feature/<feature_name>#<issue_number>`
 
