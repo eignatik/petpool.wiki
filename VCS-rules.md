@@ -5,8 +5,12 @@ Please kindly read it and apply in your collaboration activities.
 1. We are using git-flow. No direct pushes to develop/master/release* allowed. 
 1. We use pull requests. Two approvals are required to proceed with merging. The pull request owner should merge his pull requests once build checks are completed and two approvals collected.
 1. Naming of branches is to be as the following:
+
 master
+
 develop
+
 release-<version>
+
 feature/<feature_name>#<issue_number>
 
