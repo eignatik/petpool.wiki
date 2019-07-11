@@ -17,7 +17,7 @@
 1. React.js
 1. Semantic UI
 
-Please refer to [POM-xml](https://github.com/eignatik/petpool/blob/develop/pom.xml)to learn more about Java dependencies used in the project.
+Please refer to [POM-xml](https://github.com/eignatik/petpool/blob/develop/pom.xml) to learn more about Java dependencies used in the project.
 
 ## Helpful links
 
