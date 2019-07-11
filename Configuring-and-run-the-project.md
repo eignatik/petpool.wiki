@@ -7,7 +7,7 @@
 1. Installed and configured Maven 3+
 1. Installed and configured git
 
-Advice: allocate for IDEA at least 2 GB of RAM (using VM Options under Help / Edit custom VM options: `-Xmx2048m` `-Xms512m`) 
+Advice: allocate for IDEA at least 2 GB of RAM (using VM Options under Help / Edit custom VM options: `-Xmx2048m` `-Xms512m` - IDEA restart might be required)  
 
 ## Steps to configure project
 
