@@ -10,7 +10,7 @@ Steps to achieve:
 1. select "import scheme" and then "Intellij IDEA code style XML
 1. Save it as new scheme
 
-Advice: keep **Wrap on writing** option in the same section enabled
+Advice: keep **Wrap on typing** option in the same section enabled
 
 ### Enable empty lines as the last line in new files
 
