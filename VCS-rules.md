@@ -17,3 +17,9 @@ Please kindly read it and apply in your collaboration activities.
     `hotfix/<fix_name>#<issue_number>`
 
 5. While creating the pull request keep `eignatik` and `lightway82` in reviewers list and assigned list as well.
+
+## Git flow
+
+[Quick reference to git-flow ](https://datasift.github.io/gitflow/IntroducingGitFlow.html)
+
+![](https://datasift.github.io/gitflow/GitFlowFeatureBranches.png)
