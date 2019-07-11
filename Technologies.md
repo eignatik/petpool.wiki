@@ -21,11 +21,11 @@ Please refer to [POM-xml](https://github.com/eignatik/petpool/blob/develop/pom.x
 
 ## Helpful links
 
-[SpringBoot Reference Guide](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/)
-[Hibernate Documentation](https://hibernate.org/orm/documentation/5.4/)
-[Guava Project](https://github.com/google/guava)
-[Apache Commons](https://commons.apache.org/) (check their web-site for other Commons libraries)
-[Mockito Reference](https://static.javadoc.io/org.mockito/mockito-core/2.28.2/org/mockito/Mockito.html)
-[Project Lombok](https://projectlombok.org/features/all)
-[React.js Reference ](https://reactjs.org/docs/getting-started.html)
-[Semantic UI](https://react.semantic-ui.com/)
+1. [SpringBoot Reference Guide](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/)
+1.[Hibernate Documentation](https://hibernate.org/orm/documentation/5.4/)
+1. [Guava Project](https://github.com/google/guava)
+1. [Apache Commons](https://commons.apache.org/) (check their web-site for other Commons libraries)
+1. [Mockito Reference](https://static.javadoc.io/org.mockito/mockito-core/2.28.2/org/mockito/Mockito.html)
+1. [Project Lombok](https://projectlombok.org/features/all)
+1. [React.js Reference ](https://reactjs.org/docs/getting-started.html)
+1. [Semantic UI](https://react.semantic-ui.com/)
