@@ -6,14 +6,14 @@ Please kindly read it and apply in your collaboration activities.
 1. We use pull requests. One approval is required to proceed with merging. The pull request owner should merge his pull requests once build checks are completed and one approval collected.
 1. Naming of branches is to be as the following:
 
-`master`
+    `master`
 
-`develop`
+    `develop`
 
-`release-<version>`
+    `release-<version>`
 
-`feature/<feature_name>#<issue_number>`
+    `feature/<feature_name>#<issue_number>`
 
-`hotfix/<fix_name>#<issue_number>`
+    `hotfix/<fix_name>#<issue_number>`
 
-1. While creating the pull request keep `eignatik` and `lightway82` in reviewers list and assigned list as well.
+5. While creating the pull request keep `eignatik` and `lightway82` in reviewers list and assigned list as well.
