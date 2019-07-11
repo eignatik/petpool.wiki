@@ -22,7 +22,7 @@ Please refer to [POM-xml](https://github.com/eignatik/petpool/blob/develop/pom.x
 ## Helpful links
 
 1. [SpringBoot Reference Guide](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/)
-1.[Hibernate Documentation](https://hibernate.org/orm/documentation/5.4/)
+1. [Hibernate Documentation](https://hibernate.org/orm/documentation/5.4/)
 1. [Guava Project](https://github.com/google/guava)
 1. [Apache Commons](https://commons.apache.org/) (check their web-site for other Commons libraries)
 1. [Mockito Reference](https://static.javadoc.io/org.mockito/mockito-core/2.28.2/org/mockito/Mockito.html)
