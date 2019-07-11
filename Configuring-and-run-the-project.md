@@ -11,15 +11,25 @@ Advice: allocate for IDEA at least 2 GB of RAM (using VM Options under Help / Ed
 
 ## Steps to configure project
 
+### Downloading the project 
+
 Using console
 1. navigate to the place you want to store the project
 1. `git clone https://github.com/eignatik/petpool.git` (note: directory `petpool` will be created automatically)
-1. proceed to step number 3 in "Using IDEA"
+1. proceed to "configure the project"
 
 Using IDEA 
 1. open IDEA
 1. in the project viewer select "checkout from VCS" and select "import from GitHub" and put there a link `https://github.com/eignatik/petpool.git`
-1. ...
+
+### Configure the project
+
+Probably after importing the project you will see a maven pop-up in the right bottom corner of the screen.
+You can choose "Enable auto import" or "Import changes". In case of the second option you will need to make import manually again when new dependencies added.
+ 
+![](https://docs.geotools.org/latest/userguide/_images/auto_import.png) 
+
+....
 
 
 ## Helpful notes
