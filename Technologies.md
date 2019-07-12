@@ -19,7 +19,7 @@
 1. Gradle
 1. Kotlin (only in Gradle configuration)
 
-Please refer to [POM-xml](https://github.com/eignatik/petpool/blob/develop/pom.xml) to learn more about Java dependencies used in the project.
+Please refer to [POM-xml](https://github.com/eignatik/petpool/blob/develop/build.gradle.kts) to learn more about Java dependencies used in the project.
 
 ## Helpful links
 
