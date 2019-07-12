@@ -1,5 +1,5 @@
 ## List of technologies
-1. Java 9 (Probably we will migrate to 11 or 12 soon due to CI limitation)
+1. Java 11
 1. SpringBoot with embedded Tomcat
 1. Spring MVC
 1. Hibernate ORM
@@ -16,6 +16,8 @@
 1. CSS
 1. React.js
 1. Semantic UI
+1. Gradle
+1. Kotlin (only in Gradle configuration)
 
 Please refer to [POM-xml](https://github.com/eignatik/petpool/blob/develop/pom.xml) to learn more about Java dependencies used in the project.
 
