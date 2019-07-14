@@ -22,7 +22,14 @@ Please kindly read it and apply in your collaboration activities.
 7. When writing commit messages please use the following template:
 
 > #<track_number> <short description>
+
 > <optional_detailed_description>
+
+Example:
+
+> #2099 Create new domain entity
+
+> All related classes to user domain.
 
 ## Git flow
 
