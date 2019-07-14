@@ -19,6 +19,10 @@ Please kindly read it and apply in your collaboration activities.
 
 5. While creating the pull request keep `eignatik` and `lightway82` in reviewers list and assigned list as well.
 6. You are allowed to make forks. But don't work with the project using forks. Always clone the project.
+7. When writing commit messages please use the following template:
+
+> #<track_number> <short description>
+> <optional_detailed_description>
 
 ## Git flow
 
