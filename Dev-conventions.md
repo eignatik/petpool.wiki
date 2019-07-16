@@ -20,4 +20,5 @@ Sometimes in *nix-like systems in some circumstances a lack of empty line could 
 
 ## Notes
 1. Always use a reformat code functionality before you push some changes.
-2. Please use English to express yourself in commit messages, code comments, PR, etc as we consider the possibility of English speaking persons participation. You probably won't be using English a lot of time. 
+2. Please use English to express yourself in commit messages, code comments, and documentation.
+3. **It's okay to use Russian language in PRs, comments on GitHub, in task tracking.**
