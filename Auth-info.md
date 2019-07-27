@@ -9,7 +9,7 @@ We use jwt auth with spring security.
 [JWT parse and create ](https://blog.gelin.ru/2017/09/jwt.html)
 
 Пример работы с jwt:
-`
+```
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.SignatureAlgorithm;
@@ -51,4 +51,5 @@ public class Common {
 
   }
 
-}`
+}
+```
