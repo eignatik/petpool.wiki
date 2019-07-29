@@ -32,7 +32,24 @@ You can choose "Enable auto import" or "Import changes". In case of the second o
 
 ### Run the back-end project
 
+#### Configure local data base instance
+
+As we have remote data base connection configured by default you need to create a local data base instance if you don't want to create some impact on others (or get some).
+
+Follow this instruction to configure local data base with MySQL Server.
+
+If you are using Linux or Mac OS probably mysql is already installed as a part of the core packages. You can check it via terminal `mysql --version`, or `Whereis mysql`. If you found it installed you can skip MySQL installation process and proceed to the data base configuring directly.
+
+##### MySQL installation
+1. Go to the official MySQL web-site: [click here to proceed](https://dev.mysql.com/downloads/)
+1. Download and install MySQL Community Server for your OS
+1. * Optionally you can download MySQL Workbench as a RDBMS (not everyone likes terminals we get it)
+
+#### Run application
+
 Try to run Application class. If it started you are lucky one!
+It should launch application and start tomcat container on the port 8080.
+Check the log.
 
 **What if it didn't?** 
 
