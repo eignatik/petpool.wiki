@@ -61,17 +61,38 @@ It's a bit more complicated but you can refer to the same link for details [LINK
 Run `mysqld` and will start the server.
 
 **Common steps**
+1. Pick up the data base name and consider it as <DB_NAME>
 1. Run `mysql -uroot -p<passoword>`
-1. Create new DB `CREATE DATABASE dbname;` (you can come up with something more interesting that dbname)
-1. Run `USE dbname`
+1. Create new DB `CREATE DATABASE <DB_NAME>;`
+1. Run `USE <DB_NAME>`
 (Refer to [detailed instruction](https://www.a2hosting.com/kb/developer-corner/mysql/managing-mysql-databases-and-users-from-the-command-line))
 
 That's all. Now when the database instance is up and running you can connect to your new database.
 Connection details will be: 
 
-`jdbc:mysql://localhost:3306/<dbName>`
+`jdbc:mysql://localhost:3306/<DB_NAME>`
 
-Use `root` and root's password for db (it's just a local database for testing, no need to create a user)
+Use `root` and root's password for db (it's just a local database for testing, no need to create a user)ю
+
+**Encrypt the password**
+
+To use data base you also need to encrypt the database password using a dedicated Gradle task for that: [instruction](https://github.com/eignatik/petpool/wiki/Passwords-encryption)
+Encrypt your password and consider it as <ENC_PASSWORD>.
+
+**Configure project with local data base**
+
+Create a file in `src/resources/` with name `environment-local.properties`
+Place the following properties in there. Keep in mind that you need substitute all <VARS> there:
+
+```
+db.url=jdbc:mysql://localhost:3306/<DB_NAME>?autoReconnect=true&useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC&useSSL=true&verifyServerCertificate=false
+db.name=<DB_NAME>
+db.user=root
+db.password=<ENC_PASSWORD>
+db.hibernateHbm2ddlAuto=create-drop
+```
+
+Don't try to commit this file anyhow. It's in a gitignore file and dedicated only for local usage as it overrides the actual db configuration.
 
 #### Run application
 
