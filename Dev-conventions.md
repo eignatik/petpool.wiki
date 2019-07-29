@@ -66,6 +66,11 @@ Using labels it's possible to describe estimation.
 
 Using milestones we describe sprints.
 
+## Code Quality 
+
+We are writing tests. We prefer to use TDD. But you are not forced to use TDD. But you are forced to write tests on the code you invent. 
+
+There is a Sonar job configured that collects all the code smells, mistakes, and uncovered lines you left. You always can check your technical debt in the [Sonar](https://sonarcloud.io/dashboard?id=eignatik_petpool).
 
 ## Notes
 1. Always use a reformat code functionality before you push some changes.
