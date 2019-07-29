@@ -1,6 +1,4 @@
-## Overall
-
-## Prerequisite  
+# Prerequisite  
 
 1. Java installed not older than 11th version.
 1. Community or Ultimate version of Intellij IDEA.
@@ -9,9 +7,9 @@
 
 Advice: allocate for IDEA at least 2 GB of RAM (using VM Options under Help / Edit custom VM options: `-Xmx2048m` `-Xms512m` - IDEA restart might be required)  
 
-## Steps to configure project
+# Steps to configure project
 
-### Downloading the back-end project 
+## Downloading the back-end project 
 
 If you are not planning to code in Java on back-end you still need to clone and run the back-end project. It is required to have a connection between application especially if you are testing some functionality that requires authentication, or some fetches from back-end.  
 
@@ -24,16 +22,16 @@ Using IDEA
 1. open IDEA
 1. in the project viewer select "checkout from VCS" and select "import from GitHub" and put there a link `https://github.com/eignatik/petpool.git`
 
-### Configure the project
+## Configure the project
 
 Probably after importing the project you will see a Gradle pop-up in the right bottom corner of the screen.
 You can choose "Enable auto import" or "Import changes". In case of the second option you will need to make import manually again when new dependencies added.
  
 ![](https://docs.geotools.org/latest/userguide/_images/auto_import.png) 
 
-### Run the back-end project
+## Run the back-end project
 
-#### Configure local data base instance
+### Configure local data base instance
 
 As we have a remote data base connection configured by default you need to create a local data base instance if you don't want to create some impact on others (or get some).
 
@@ -41,7 +39,7 @@ Follow this instruction to configure local data base with MySQL Server.
 
 If you are using Linux or Mac OS probably mysql is already installed as a part of the core packages. You can check it via terminal `mysql --version`, or `Whereis mysql`. If you found it installed you can skip MySQL installation process and proceed to the data base configuring directly.
 
-##### MySQL installation
+#### MySQL installation
 1. Go to the official MySQL web-site: [click here to proceed](https://dev.mysql.com/downloads/)
 1. Download and install MySQL Community Server for your OS
 1. * Optionally you can download MySQL Workbench as a RDBMS (not everyone likes terminals we get it)
@@ -50,7 +48,7 @@ If you are using Linux or Mac OS probably mysql is already installed as a part o
 
 !!!**Install MySQL Server following a set-up wizard. When the wizard asks you about encryption pick up the "Use legacy encryption" option.**
 
-##### MySQL run and configure
+#### MySQL run and configure
 
 **Mac OS**
 If you are using Mac OS you are the most lucky guy as you can start server with Mac OS preferences.
@@ -79,7 +77,7 @@ Use `root` and root's password for db (it's just a local database for testing, n
 To use data base you also need to encrypt the database password using a dedicated Gradle task for that: [instruction](https://github.com/eignatik/petpool/wiki/Passwords-encryption)
 Encrypt your password and consider it as <ENC_PASSWORD>.
 
-**Configure project with local data base**
+#### Configure project with local data base
 
 Create a file in `src/resources/` with name `environment-local.properties`
 Place the following properties in there. Keep in mind that you need substitute all <VARS> there:
@@ -94,7 +92,7 @@ db.hibernateHbm2ddlAuto=create-drop
 
 Don't try to commit this file anyhow. It's in a gitignore file and dedicated only for local usage as it overrides the actual db configuration.
 
-#### Run application
+### Run application
 
 Try to run Application class. If it started you are lucky one!
 It should launch application and start tomcat container on the port 8080.
@@ -107,6 +105,8 @@ Check the log.
 Analyse the error log. Probably you have wrong version of Java. Try to configure IDEA to use latest Java version (not earlier than 11th version).
 
  Contact us if you experience issues.
+
+## Configure a Front-end project
 
 ### Downloading the Front-end project
 
@@ -153,9 +153,9 @@ Now, after saving changes you are eligible to run npm project using IDEA/WebStro
 
 ![](https://eignatik.space/wp-content/uploads/2019/07/Screenshot-2019-07-29-at-17.37.10.png)
 
-## Helpful notes
+# Helpful notes
 
-### Lombok doesn't work
+## Lombok doesn't work
 
 You may encounter the issue that Lombok annotations don't work in your project at all. It's know issue, don't panic. All you need to do is to turn on Lombok annotation processor in IDEA preferences. 
 
@@ -169,6 +169,6 @@ If you still encounter the same issue add the Lombok to classpath as below:
 
 ![](https://eignatik.space/wp-content/uploads/2019/07/Screenshot-2019-07-12-at-20.59.04.png)
 
-### Inability to start the application
+## Inability to start the application
 
 If you encounter inability to start the project due to error with "heap size" kind of things, you need to adjust the memory allocated for Java process in run configuration in IDEA. (desc will be later) 
