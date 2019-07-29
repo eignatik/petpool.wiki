@@ -80,7 +80,7 @@ Encrypt your password and consider it as <ENC_PASSWORD>.
 #### Configure project with local data base
 
 Create a file in `src/resources/` with name `environment-local.properties`
-Place the following properties in there. Keep in mind that you need substitute all <VARIABLES> there:
+Place the following properties in there. Keep in mind that you need substitute all <THIS_KIND_VARS> there:
 
 ```
 db.url=jdbc:mysql://localhost:3306/<DB_NAME>?autoReconnect=true&useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC&useSSL=true&verifyServerCertificate=false
