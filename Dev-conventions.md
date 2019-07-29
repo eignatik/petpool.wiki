@@ -72,6 +72,8 @@ We are writing tests. We prefer to use TDD. But you are not forced to use TDD. B
 
 There is a Sonar job configured that collects all the code smells, mistakes, and uncovered lines you left. You always can check your technical debt in the [Sonar](https://sonarcloud.io/dashboard?id=eignatik_petpool).
 
+Please refer to the [video](https://youtu.be/5pb1wseEXog) to understand how to find your technical debt in the Sonar.
+
 ## Notes
 1. Always use a reformat code functionality before you push some changes.
 2. Please use English to express yourself in commit messages, code comments, and documentation.
