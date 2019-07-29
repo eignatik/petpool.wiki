@@ -70,7 +70,7 @@ Using milestones we describe sprints.
 
 We are writing tests. We prefer to use TDD. But you are not forced to use TDD. But you are forced to write tests on the code you invent. 
 
-There is a Sonar job configured that collects all the code smells, mistakes, and uncovered lines you left. You always can check your technical debt in the [Sonar](https://sonarcloud.io/dashboard?id=eignatik_petpool).
+There is a Sonar job configured that collects all the code smells, mistakes, and uncovered lines you left. You always can check your technical debt in the [Sonar - back-end project](https://sonarcloud.io/dashboard?id=eignatik_petpool) and [Sonar - front-end project](https://sonarcloud.io/dashboard?id=eignatik_petpool-ui).
 
 Please refer to the [video](https://youtu.be/5pb1wseEXog) to understand how to find your technical debt in the Sonar.
 
