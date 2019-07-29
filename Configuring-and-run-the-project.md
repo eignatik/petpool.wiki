@@ -12,6 +12,8 @@ Advice: allocate for IDEA at least 2 GB of RAM (using VM Options under Help / Ed
 
 ### Downloading the back-end project 
 
+If you are not planning to code in Java on back-end you still need to clone and run the back-end project. It is required to have a connection between application especially if you are testing some functionality that requires authentication, or some fetches from back-end.  
+
 Using console
 1. navigate to the place you want to store the project
 1. `git clone https://github.com/eignatik/petpool.git` (note: directory `petpool` will be created automatically)
@@ -28,7 +30,7 @@ You can choose "Enable auto import" or "Import changes". In case of the second o
  
 ![](https://docs.geotools.org/latest/userguide/_images/auto_import.png) 
 
-### Run
+### Run the back-end project
 
 Try to run Application class. If it started you are lucky one!
 
