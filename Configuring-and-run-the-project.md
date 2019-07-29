@@ -5,6 +5,7 @@
 1. Java installed not older than 11th version.
 1. Community or Ultimate version of Intellij IDEA.
 1. Installed and configured git
+1. Installed Lombook Plugin for IDEA
 
 Advice: allocate for IDEA at least 2 GB of RAM (using VM Options under Help / Edit custom VM options: `-Xmx2048m` `-Xms512m` - IDEA restart might be required)  
 
