@@ -10,7 +10,7 @@ Advice: allocate for IDEA at least 2 GB of RAM (using VM Options under Help / Ed
 
 ## Steps to configure project
 
-### Downloading the project 
+### Downloading the back-end project 
 
 Using console
 1. navigate to the place you want to store the project
@@ -39,6 +39,34 @@ Try to run Application class. If it started you are lucky one!
 Analyse the error log. Probably you have wrong version of Java. Try to configure IDEA to use latest Java version (not earlier than 11th version).
 
  Contact us if you experience issues.
+
+### Downloading the Front-end project
+
+Even if you are not planning to work as a full stack or front-end developer it's required to have front-end project downloaded and ready for running as it will be needed during development and debugging.
+
+Using console:
+
+1. navigate to the directory where you are planning to store the project
+1. clone the project `git clone https://github.com/eignatik/petpool-ui.git`
+1. proceed to "launching" step
+
+Using IDEA/WebStorm 
+
+1. create new project from Git
+1. enter the URL `git clone https://github.com/eignatik/petpool-ui.git`
+1. finish creating new project
+
+### Launching front-end project
+
+There are two ways to launch the client. 
+* If you din't want to open front-end project in IDE, you can just navigate to the project folder via terminal `cd <PATH-TO-PROJECT>/petpool-ui` and then run a command `npm run start`. It will launch the client from the console and a browser window will be open.
+* Using IDEA or WebStorm you can create a run configuration for npm (refer to the step "launch the Node project with IDEA/WebStorm")
+
+When you launched the project it automatically configured for local instance of the back-end launched on the port 8080. 
+If you have launched the back end app already, after proceeding to Dashboard page you will see `Server status: up&running` or error if there is no connection between the front-end and back-end applications.
+
+### Launch the Node project with IDEA/WebStorm
+
 
 
 ## Helpful notes
