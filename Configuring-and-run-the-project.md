@@ -53,7 +53,7 @@ Using console:
 Using IDEA/WebStorm 
 
 1. create new project from Git
-1. enter the URL `git clone https://github.com/eignatik/petpool-ui.git`
+1. enter the URL `https://github.com/eignatik/petpool-ui.git`
 1. finish creating new project
 
 ### Launching front-end project
@@ -67,7 +67,23 @@ If you have launched the back end app already, after proceeding to Dashboard pag
 
 ### Launch the Node project with IDEA/WebStorm
 
+Follow the instruction according to screenshots
 
+After you create the project you need to create a project configuration as per the image below:
+
+!()[https://eignatik.space/wp-content/uploads/2019/07/Screenshot-2019-07-29-at-17.36.31.png]
+
+Create new run configuration for specific framework/tool (npm per instance)
+
+!()[https://eignatik.space/wp-content/uploads/2019/07/Screenshot-2019-07-29-at-17.36.42.png]
+
+Fill all the settings as below:
+
+![](https://eignatik.space/wp-content/uploads/2019/07/Screenshot-2019-07-29-at-17.36.55.png)
+
+Now, after saving changes you are eligible to run npm project using IDEA/WebStrorm using default GUI buttons:
+
+![](https://eignatik.space/wp-content/uploads/2019/07/Screenshot-2019-07-29-at-17.37.10.png)
 
 ## Helpful notes
 
