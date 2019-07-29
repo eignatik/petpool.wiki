@@ -49,6 +49,28 @@ If you are using Linux or Mac OS probably mysql is already installed as a part o
 
 !!!**Install MySQL Server following a set-up wizard. When the wizard asks you about encryption pick up the "Use legacy encryption" option.**
 
+##### MySQL run and configure
+
+**Mac OS**
+If you are using Mac OS you are the most lucky guy as you can start server with Mac OS preferences.
+Go to Preferences, and on the dashboard you can notice MySQL icon on the bottom. Press it and you will see the instances active. Refer to link [LINK](https://tableplus.io/blog/2018/10/how-to-start-stop-restart-mysql-server.html) for details.
+
+**Windows and Linux**
+It's a bit more complicated but you can refer to the same link for details [LINK](https://tableplus.io/blog/2018/10/how-to-start-stop-restart-mysql-server.html) for details.
+Run `mysqld` and will start the server.
+
+**Common steps**
+1. Run `mysql -uroot -p<passoword>`
+1. Run `GRANT ALL PRIVILEGES ON *.* TO 'username'@'localhost' IDENTIFIED BY 'password';` where username and password to be replaced with user and user's password you want to create
+1. Log out from mysql typing `\q`
+1. Log in using `mysql -u<username> -p<password>` (those are you created on the previous step)
+1. Create new DB `CREATE DATABASE dbname;` (you can come up with something more interesting that dbname)
+1. Run `USE dbname`
+(Refer to [detailed instruction](https://www.a2hosting.com/kb/developer-corner/mysql/managing-mysql-databases-and-users-from-the-command-line))
+
+That's all. Now when the database instance is up and running you can connect to your new database.
+Connection details will be: 
+
 #### Run application
 
 Try to run Application class. If it started you are lucky one!
