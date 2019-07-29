@@ -61,15 +61,16 @@ Run `mysqld` and will start the server.
 
 **Common steps**
 1. Run `mysql -uroot -p<passoword>`
-1. Run `GRANT ALL PRIVILEGES ON *.* TO 'username'@'localhost' IDENTIFIED BY 'password';` where username and password to be replaced with user and user's password you want to create
-1. Log out from mysql typing `\q`
-1. Log in using `mysql -u<username> -p<password>` (those are you created on the previous step)
 1. Create new DB `CREATE DATABASE dbname;` (you can come up with something more interesting that dbname)
 1. Run `USE dbname`
 (Refer to [detailed instruction](https://www.a2hosting.com/kb/developer-corner/mysql/managing-mysql-databases-and-users-from-the-command-line))
 
 That's all. Now when the database instance is up and running you can connect to your new database.
 Connection details will be: 
+
+`jdbc:mysql://localhost:3306/<dbName>`
+
+Use `root` and root's password for db (it's just a local database for testing, no need to create a user)
 
 #### Run application
 
