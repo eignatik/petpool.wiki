@@ -34,7 +34,7 @@ You can choose "Enable auto import" or "Import changes". In case of the second o
 
 #### Configure local data base instance
 
-As we have remote data base connection configured by default you need to create a local data base instance if you don't want to create some impact on others (or get some).
+As we have a remote data base connection configured by default you need to create a local data base instance if you don't want to create some impact on others (or get some).
 
 Follow this instruction to configure local data base with MySQL Server.
 
@@ -44,6 +44,10 @@ If you are using Linux or Mac OS probably mysql is already installed as a part o
 1. Go to the official MySQL web-site: [click here to proceed](https://dev.mysql.com/downloads/)
 1. Download and install MySQL Community Server for your OS
 1. * Optionally you can download MySQL Workbench as a RDBMS (not everyone likes terminals we get it)
+
+*Note:* Oracle forces you to issue the Oracle account if you want to download any product. 
+
+!!!**Install MySQL Server following a set-up wizard. When the wizard asks you about encryption pick up the "Use legacy encryption" option.**
 
 #### Run application
 
