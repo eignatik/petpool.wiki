@@ -18,6 +18,55 @@ Ensure that you have enabled the option under this path: **Preferences / Editor 
 
 Sometimes in *nix-like systems in some circumstances a lack of empty line could be treated as file hasn't ended which can cause errors and discrepancies. 
 
+## Task tracking
+
+For Stories the next template is used:
+
+```
+## Description
+
+...
+
+## DoD
+1. ...
+1. ...
+...
+
+## Implementation Notes
+
+...
+```
+
+For Stories the next template is used:
+
+```
+## Description
+
+...
+
+## STR
+1. ...
+1. ...
+
+## DoD
+1. ...
+1. ...
+...
+
+## Implementation Notes
+
+...
+```
+
+Each task is assigned to team TM1, TM2, or TM3.
+
+Task should also contain a link to the Epic task if there is any.
+
+Using labels it's possible to describe estimation.
+
+Using milestones we describe sprints.
+
+
 ## Notes
 1. Always use a reformat code functionality before you push some changes.
 2. Please use English to express yourself in commit messages, code comments, and documentation.
