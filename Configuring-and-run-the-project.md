@@ -139,11 +139,11 @@ Follow the instruction according to screenshots
 
 After you create the project you need to create a project configuration as per the image below:
 
-!()[https://eignatik.space/wp-content/uploads/2019/07/Screenshot-2019-07-29-at-17.36.31.png]
+![][https://eignatik.space/wp-content/uploads/2019/07/Screenshot-2019-07-29-at-17.36.31.png]
 
 Create new run configuration for specific framework/tool (npm per instance)
 
-!()[https://eignatik.space/wp-content/uploads/2019/07/Screenshot-2019-07-29-at-17.36.42.png]
+![][https://eignatik.space/wp-content/uploads/2019/07/Screenshot-2019-07-29-at-17.36.42.png]
 
 Fill all the settings as below:
 
