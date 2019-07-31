@@ -51,3 +51,6 @@ Process finished with exit code 1
 20:19:20	 From andrey : спасибо
 20:19:28	 From Olga : спасибо. До встречи!
 ```
+***
+
+[Introduction to the back-end project - 30/07/2019](https://youtu.be/c_EMwcFDyBI)
