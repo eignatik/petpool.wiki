@@ -95,6 +95,8 @@ Don't try to commit this file anyhow. It's in a gitignore file and dedicated onl
 
 ### Run application
 
+[Ensure that you configured encryption keys](https://github.com/eignatik/petpool/wiki/Configure-encryption-keys-for-application)
+
 Try to run Application class. If it started you are lucky one!
 It should launch application and start tomcat container on the port 8080.
 Check the log.
