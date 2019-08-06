@@ -176,6 +176,8 @@ If you still encounter the same issue add the Lombok to classpath as below:
 
 If you encounter inability to start the project due to error with "heap size" kind of things, you need to adjust the memory allocated for Java process in run configuration in IDEA. (desc will be later) 
 
-## Exception `Caused by: java.lang.IllegalArgumentException: Could not resolve placeholder 'encryption.key' in value "${encryption.key}"` or `Caused by: java.lang.IllegalArgumentException: Could not resolve placeholder 'encryptionJwt.key' in value "${encryptionJwt.key}"`
+## Exception about placeholders 
+
+`Caused by: java.lang.IllegalArgumentException: Could not resolve placeholder 'encryption.key' in value "${encryption.key}"` or `Caused by: java.lang.IllegalArgumentException: Could not resolve placeholder 'security.encryptionKeyJwt' in value "${security.encryptionKeyJwt}"`
 
 [Ensure that you configured encryption keys](https://github.com/eignatik/petpool/wiki/Configure-encryption-keys-for-application)
