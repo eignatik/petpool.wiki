@@ -15,3 +15,7 @@ In IDEA you can Edit Configuration of the Spring application by adding a VM opti
 When you are running the application you need to pass a command line argument `-Dencryption.key.jwt=<enc_key>`.
 
 In IDEA you can Edit Configuration of the Spring application by adding a VM option to the launch.
+
+![](https://eignatik.space/wp-content/uploads/2019/08/Screenshot-2019-08-06-at-21.05.52.png)
+
+![](https://eignatik.space/wp-content/uploads/2019/08/Screenshot-2019-08-06-at-21.06.05.png)
