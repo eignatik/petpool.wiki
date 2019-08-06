@@ -178,6 +178,14 @@ If you encounter inability to start the project due to error with "heap size" ki
 
 ## Exception about placeholders 
 
-`Caused by: java.lang.IllegalArgumentException: Could not resolve placeholder 'encryption.key' in value "${encryption.key}"` or `Caused by: java.lang.IllegalArgumentException: Could not resolve placeholder 'security.encryptionKeyJwt' in value "${security.encryptionKeyJwt}"`
+```
+Caused by: java.lang.IllegalArgumentException: Could not resolve placeholder 'encryption.key' in value "${encryption.key}"
+``` 
+
+or 
+
+```
+Caused by: java.lang.IllegalArgumentException: Could not resolve placeholder 'security.encryptionKeyJwt' in value "${security.encryptionKeyJwt}"
+```
 
 [Ensure that you configured encryption keys](https://github.com/eignatik/petpool/wiki/Configure-encryption-keys-for-application)
