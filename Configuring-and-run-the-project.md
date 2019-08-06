@@ -62,8 +62,8 @@ Run `mysqld` and will start the server.
 **Common steps**
 1. Pick up the data base name and consider it as <DB_NAME>
 1. Run `mysql -uroot -p<passoword>`
-1. Create new DB `CREATE DATABASE <DB_NAME>;`
-1. Run `USE <DB_NAME>`
+1. Create new DB using a command in mysql console `CREATE DATABASE <DB_NAME>;`
+1. Run command `USE <DB_NAME>` in mysql console
 (Refer to [detailed instruction](https://www.a2hosting.com/kb/developer-corner/mysql/managing-mysql-databases-and-users-from-the-command-line))
 
 That's all. Now when the database instance is up and running you can connect to your new database.
