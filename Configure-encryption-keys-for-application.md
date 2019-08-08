@@ -12,7 +12,7 @@ In IDEA you can Edit Configuration of the Spring application by adding a VM opti
 
 ## JWT Encryption key
 
-When you are running the application you need to pass a command line argument `-Dencryption.key.jwt=<enc_key>`.
+When you are running the application you need to pass a command line argument `-Dsecurity.encryptionKeyJwt=<enc_key>`.
 
 In IDEA you can Edit Configuration of the Spring application by adding a VM option to the launch.
 
