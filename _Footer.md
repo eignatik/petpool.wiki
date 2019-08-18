@@ -1,1 +1,0 @@
-https://yadi.sk/i/o0BH8fy9hVqprw
